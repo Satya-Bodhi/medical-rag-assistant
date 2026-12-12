@@ -4,7 +4,7 @@ A retrieval-augmented generation (RAG) assistant that answers clinical questions
 
 Built for the Generative AI project in the UT Austin Post Graduate Program in AI & Machine Learning.
 
-📝 **Write-up:** [Six lessons from testing a medical RAG assistant](ARTICLE_LINK) · 📑 **Slides:** [docs/medical-rag-lessons.pdf](docs/medical-rag-lessons.pdf)
+📝 **Write-up:** [Six lessons from testing a medical RAG assistant]([(https://www.linkedin.com/pulse/grounded-cited-still-wrong-what-testing-medical-rag-real-mookherjee-sj7cc/)) · 📑 **Slides:** [docs/medical-rag-lessons.pdf](docs/medical-rag-lessons.pdf)
 
 > **Not for clinical use.** This is a learning project. The source is a 2011 edition, and several of its recommendations have since been revised.
 
