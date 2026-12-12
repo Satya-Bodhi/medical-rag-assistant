@@ -1,0 +1,17 @@
+# Secrets
+config.json
+.env
+
+# Source document (licensed, not redistributed)
+*.pdf
+!docs/*.pdf
+
+# Vector databases built by the notebook
+medical_db/
+medical_db_small/
+
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
